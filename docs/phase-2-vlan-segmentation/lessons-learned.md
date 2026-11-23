@@ -41,7 +41,7 @@ Docker routes published ports in the `nat` table, so host firewall rules in `INP
 ```sh
 sudo iptables -L DOCKER-USER -n --line-numbers
 # insert above the final DROP; replace 4 with that line number
-sudo iptables -I DOCKER-USER 4 -s 10.0.20.0/24 -p tcp \
+sudo iptables -I DOCKER-USER 4 -s 192.0.2.128/27 -p tcp \
   -m conntrack --ctorigdstport 2222 -j RETURN
 ```
 
