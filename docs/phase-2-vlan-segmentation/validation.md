@@ -22,12 +22,12 @@ A segmentation test proves something only if it would fail when the firewall is 
 Route check on a station (example address):
 
 ```sh
-route -n get 10.0.10.5          # macOS: "interface:" must be the wired one
-ip route get 10.0.10.5          # Linux: "dev" must be the wired one
-traceroute -n -m 1 10.0.10.5    # first hop must be 10.0.20.1, the Clients gateway
+route -n get 192.0.2.5          # macOS: "interface:" must be the wired one
+ip route get 192.0.2.5          # Linux: "dev" must be the wired one
+traceroute -n -m 1 192.0.2.5    # first hop must be 192.0.2.129, the Clients gateway
 ```
 
-On Windows: `tracert -d -h 1 10.0.10.5`.
+On Windows: `tracert -d -h 1 192.0.2.5`.
 
 ---
 
