@@ -33,7 +33,7 @@ Validate that the managed network cutover was successful and that all core servi
 | HA DNS VIP reachability | ✅ Passed | [HA DNS VIP Reachable After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/14-ha-dns-vip-reachable-after-cutover.png) |
 | Proxmox access | ✅ Passed | [Proxmox Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/15-proxmox-access-after-cutover.png) |
 | Grafana access | ✅ Passed | [Grafana Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/16-grafana-access-after-cutover.png) |
-| Omada Controller access | ✅ Passed | [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-omada-controller-after-cutover.png) |
+| Omada Controller access | ✅ Passed | [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-controller-after-cutover.png) |
 | RustDesk remote access | ✅ Passed | [RustDesk Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/18-rustdesk-access-after-cutover.png) |
 | Final Omada visibility | ✅ Passed | [Final Omada Topology and Client List](../../screenshots-redacted/phase-1-managed-network-cutover/20-final-omada-topology-client-list.png) |
 
@@ -70,7 +70,7 @@ Core infrastructure services remained reachable after the cutover.
 |---|---:|---|
 | Proxmox | ✅ Passed | [Proxmox Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/15-proxmox-access-after-cutover.png) |
 | Grafana | ✅ Passed | [Grafana Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/16-grafana-access-after-cutover.png) |
-| Omada Controller | ✅ Passed | [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-omada-controller-after-cutover.png) |
+| Omada Controller | ✅ Passed | [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-controller-after-cutover.png) |
 | RustDesk | ✅ Passed | [RustDesk Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/18-rustdesk-access-after-cutover.png) |
 
 ---

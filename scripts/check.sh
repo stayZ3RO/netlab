@@ -37,3 +37,4 @@ echo "No empty Markdown files found."
 
 python3 scripts/check-status-index.py
 python3 scripts/check-relative-links.py
+python3 scripts/check-public-safety.py

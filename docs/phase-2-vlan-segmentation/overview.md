@@ -21,17 +21,17 @@
 
 ## Segment Plan
 
-> **Example addressing.** The VLAN IDs and subnets below are examples for this write-up. They do not match the real plan.
+> **Example addressing.** The VLAN IDs and subnets below are documentation examples for this write-up. They do not match the real plan.
 
 | Segment | Role | Example VLAN | Example subnet | State after the first sitting |
 |---|---|---:|---|---|
-| Servers | Hypervisors, DNS pair, reverse proxy, subnet routers, service VMs | untagged | 10.0.10.0/24 | Unchanged; all servers still here |
-| Lab services | Service VMs that do not need to sit with the core | 11 | 10.0.11.0/24 | Empty |
-| CI | Build runners | 12 | 10.0.12.0/24 | Empty |
-| Agents | Machines that run automation agents | 13 | 10.0.13.0/24 | Empty |
-| Clients | The owner's wired workstations | 20 | 10.0.20.0/24 | Four wired stations |
-| Untrusted Wi-Fi | The current mesh and every device on it | 21 | 10.0.21.0/24 | Whole mesh |
-| Guests | Visitors | 30 | 10.0.30.0/24 | Empty |
+| Servers | Hypervisors, DNS pair, reverse proxy, subnet routers, service VMs | untagged | 192.0.2.0/27 | Unchanged; all servers still here |
+| Lab services | Service VMs that do not need to sit with the core | 11 | 192.0.2.32/27 | Empty |
+| CI | Build runners | 12 | 192.0.2.64/27 | Empty |
+| Agents | Machines that run automation agents | 13 | 192.0.2.96/27 | Empty |
+| Clients | The owner's wired workstations | 20 | 192.0.2.128/27 | Four wired stations |
+| Untrusted Wi-Fi | The current mesh and every device on it | 21 | 192.0.2.160/27 | Whole mesh |
+| Guests | Visitors | 30 | 192.0.2.192/27 | Empty |
 
 Each segment is one network in one custom zone. The Servers network stays in the gateway's built-in Internal zone, alone.
 

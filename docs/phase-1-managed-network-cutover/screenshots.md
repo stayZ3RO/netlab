@@ -31,7 +31,7 @@ These historical Phase 1 screenshots validate that routing, switching, DHCP, DNS
 | [HA DNS VIP Reachable After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/14-ha-dns-vip-reachable-after-cutover.png) | DNS High Availability | Confirms the HA DNS virtual IP remained reachable. |
 | [Proxmox Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/15-proxmox-access-after-cutover.png) | Infrastructure | Confirms Proxmox remained reachable after the cutover. |
 | [Grafana Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/16-grafana-access-after-cutover.png) | Monitoring | Confirms Grafana remained reachable after the cutover. |
-| [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-omada-controller-after-cutover.png) | Management | Confirms Omada Controller remained accessible after the cutover. |
+| [Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-controller-after-cutover.png) | Management | Confirms Omada Controller remained accessible after the cutover. |
 | [RustDesk Access After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/18-rustdesk-access-after-cutover.png) | Remote Access | Confirms private remote access remained available after the cutover. |
 | [Final Omada Topology and Client List](../../screenshots-redacted/phase-1-managed-network-cutover/20-final-omada-topology-client-list.png) | Topology | Shows final managed network visibility after the cutover. |
 
@@ -129,7 +129,7 @@ Confirms Grafana remained reachable after the cutover.
 
 ### Omada Controller After Cutover
 
-![Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-omada-controller-after-cutover.png)
+![Omada Controller After Cutover](../../screenshots-redacted/phase-1-managed-network-cutover/17-controller-after-cutover.png)
 
 Confirms Omada Controller remained accessible after the cutover.
 

@@ -9,7 +9,7 @@ for kind in empty sensitive link; do
     site="$tmp/$kind"
     git clone -q --local "$root" "$site"
     # Exercise the working copy, including changes made before a commit.
-    cp "$root/scripts/"{check.sh,check-status-index.py,check-relative-links.py} "$site/scripts/"
+    cp "$root/scripts/"{check.sh,check-status-index.py,check-relative-links.py,check-public-safety.py} "$site/scripts/"
     cd "$site"
     bash scripts/check.sh > "$tmp/output"
     echo "PASS clean: $kind"
